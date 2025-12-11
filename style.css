@@ -1,0 +1,390 @@
+*{
+  font-family: "Plus Jakarta Sans", sans-serif;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body{
+    background-color: #FFFEFA;
+}
+#hero{
+    padding-top: 60px;
+    background: url(image/Hero-bg.png);
+   background-size: 500px;
+   margin-bottom: 100px ;
+}
+#hero-container{
+    display: flex;
+    width: 87.5%;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    padding-right: 20px;
+    /* background-color: rebeccapurple; 
+    margin-left: auto;  
+    margin-right: auto; */  
+    margin: 0 auto;   
+}
+.bttn{   
+    background-color: #872BFF; 
+    padding: 13px 25px;
+    border: none; 
+    border-radius: 30px;     
+    font-size: 12px;
+    font-weight: bold;
+    color: #FFFEFF; 
+    cursor: pointer;
+    box-shadow: 0 11px 30px 0 #8C8C8C; 
+    transition: all 0.5s;
+}
+.bttn1{
+    cursor: pointer;
+    background: white;
+    color: black;
+   border: 1px solid #872BFF;
+    border-radius: 30px;
+    padding: 10px 15px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+#hero-contect {
+    margin-bottom: 100px;
+}
+#hero-content h1 {
+    font-size: 40px;        
+    margin-bottom: 25px;
+}
+#hero-content h1 span{
+    color: #872BFF;
+}
+#hero-content p{
+    font-size: 15px;
+    font-weight: 450;
+    color: #8A8A8A;
+    line-height: 25px; 
+    margin-bottom: 25px;
+}
+#hero-image img {
+    width: 540px;
+    vertical-align: middle;   
+}
+.container {
+    width: 87.5%; 
+    margin: 0 auto; 
+}
+#card-box{
+    display: flex;
+    justify-content: space-between;
+    gap: 23px;
+    margin-bottom: 50px;
+}
+.card{
+    background-color: white;
+    padding: 40px;
+    text-align: center;
+    width: 350px;
+    box-shadow: 0 4px 4px 0 #00000025 ;
+    border: none;
+    border-radius: 16px;
+}
+.card h3{
+    font-size: 21px;
+    font-weight: bolder;
+    line-height: 33px;
+    color: #0D1321;
+}
+.card p{
+    font-size: 16px;
+    line-height: 26px;
+    color:#8b8e96;
+}
+.card a{
+    font-size: 14px;
+    font-weight: bold;
+    color: #0D1321;
+}
+.card *{
+    margin-bottom: 15px;
+}
+
+#skill{
+    margin-bottom: 100px;
+}
+.heading{
+    margin-bottom: 50px;
+    text-align: center;
+}
+.heading h4{
+    color: #872BFF;
+    background-color: white;
+    letter-spacing: 3px;
+    font-weight: bold;
+    font-size: 20px ;
+    text-transform: uppercase;
+    margin-bottom: 15px;  
+}
+.heading h2{
+    font-size: 35px;
+    font-weight: bold;
+}
+#project{
+    margin-bottom: 120px;
+   
+}
+.project-box{
+    margin-bottom: 50px;
+}
+
+
+
+ .project-card{
+        padding: 40px;
+       border: 1px solid #872BFF;
+       border-radius:24px ;
+       background-color:#FFFEFA ;
+       display: flex;
+       gap: 20px;
+        align-items: center;
+        margin-bottom: 20px;
+    }
+    .project-image img{
+        width:400px ;
+        border-radius: 20px;
+    }
+    .project-content h2{
+        font-size: 25px;
+        font-weight:bold ;
+        color: #0E0E0E;
+    }
+    .project-content p{
+        font-size: 12px;
+        line-height: 20px;
+        color: #0E0E0E70;
+    }
+    .project-content *{
+        margin-bottom: 20px ;
+
+    }
+    .Brands{
+        padding: 40px;
+        background-color: white;
+    box-shadow: 0 4px 4px 0 #00000025 ;
+    border-radius: 20px;
+
+    }
+
+    .experience{
+        margin-bottom: 140px;
+    }
+    .company-box{
+        display: flex;
+        justify-content: center;
+        gap: 40px;
+        flex-wrap: wrap ;
+    } 
+    .btn-container{
+        text-align: center;
+        padding: 50px 0 ; 
+    }
+
+    .footer-container {
+       display: flex;
+     
+        border-top: 1px  solid #872BFF30;
+        justify-content: space-between;
+    padding: 10px 150px;
+    }
+    .fotter-image img{
+        padding-left: 20px;
+    }
+    .bttn:hover{
+       background-color: white;
+        border: 1px solid #872BFF;
+        color: black;
+    }
+    .Brands:hover{
+        background-color: rgb(236, 233, 231);
+        border: 1px solid ;
+        border-color: beige;
+    }
+    .bttn:active{
+        background-color: #8C8C8C;
+    }
+    .bttn1:active{
+          background-color: #8C8C8C;
+    }
+.hidden , #hidden{
+    display: none;
+}
+
+
+
+
+/* Laptop device 1025-1200 */
+@media screen and (max-width:1200px) {
+  #hero-content h1{
+    font-size: 30px;
+  }
+  .hero-bttn{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+  }
+  
+
+}
+/* Tablet Device 769-1024 */
+@media screen and (max-width:1024px) {
+    #hero-container{
+        display: flex;
+        flex-direction: column;
+      text-align: center;
+    }
+    .hero-bttn{
+        flex-direction: row;
+        justify-content: center;
+    }
+    #hero-image img{
+        width: 80%;
+    }
+    #hero-container{
+        padding: 0;
+    }
+/* cards responsive */
+    #card-box{
+        display: flex;
+        flex-direction: column;
+          justify-content: center;
+        align-items: center;
+    }
+    .card{
+      width: 100%;
+    }
+    .heading h2{
+        font-size: 30px;
+    }
+  .heading h4{
+    font-size:17px ;
+  }
+
+ .container1 {
+    width: 100%;
+  }
+ #project-container{
+  justify-content: center;
+  align-items: center;
+ }
+ .project-image img{
+    width: 250px;
+ }
+   .heading h2{
+        font-size:28 px;
+    }
+  .heading h4{
+    font-size:15px ;
+  }
+ .project-content * {
+    margin-bottom: 0;
+}
+
+.footer-container{
+    padding: 5px 77px;
+}
+
+}
+/* Android Divice 577-769*/
+@media screen and (max-width:768px) {
+  .heading h4{
+    font-size:15px ;
+  }
+  .heading h2{
+    font-size:26px ;
+  }
+.footer-container{
+    padding: 5px 51px;
+}
+  
+}
+/* Android Device Potrait  */
+@media screen and (max-width:576px) {
+  .heading h2{
+    font-size:23px ;
+  }
+  .heading h4{
+    font-size:12px ;
+  }
+  .project-image img{
+    width: px;
+ }
+ .project-card{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+ }
+
+    .footer-container{
+    padding: 5px 30px;
+}
+.company-box{
+    display: flex;
+    flex-direction: column;
+}
+
+}
+@media screen and (max-width:320px) {
+   .hero-bttn{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+  }
+   .heading h2{
+    font-size:18px ;
+  }
+   .heading h4{
+    font-size:10px ;
+  }
+.project-image img{
+    width:180px ;
+ }
+
+ .Brands img{
+    width: 100px ;
+ }
+.heading h2{
+    font-size:px ;
+  }
+ 
+}
+@media screen and (max-width:190px){
+#hero-content h1{
+    font-size: 10px ;
+}
+#hero-content p{
+    font-size: 6px;
+}
+#hero{
+  background-size: 200px ;
+}
+.heading h2{
+    font-size: 9px;
+}
+.heading h4{
+    font-size: 5px;
+}
+.card{
+    width: 100%;
+}
+#hero{
+    margin-bottom: 20px;
+}
+ .project-image img{
+    width:120px ;
+ }
+ .Brands img{
+    width: 50px ;
+ }
+}
+
